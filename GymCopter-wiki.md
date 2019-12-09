@@ -3,5 +3,6 @@ I'm using this wiki to track my progress in using [gym-copter](https://github.co
 Following the convention in [OpenAI Gym](https://gym.openai.com), I'm using version numbers for different stages of development of the GymCopter environment.  To get a very simple example working quickly, Version 0 (in the <b>v0</b> folder) is a trivial environment with just:
 * One state
 * Two actions (motors fully on or fully off)
-* A reward based on altitude achieved during a ten-second episode.      
+* A reward based on altitude achieved during a ten-second episode.    
+  
 Obviously, the best action in this game is to keep the motors on.  
